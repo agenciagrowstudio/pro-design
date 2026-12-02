@@ -98,9 +98,11 @@ lista o que a empresa faz e termina no botão "See more photos", que leva a um q
 com todas as fotos juntas. Drywall e taping entram no mesmo conjunto.
 
 Todas as imagens foram enviadas pelo cliente pelo WhatsApp. O mural dos depoimentos usa as
-mesmas fotos. As imagens de banco que ocupavam esses lugares foram removidas.
+mesmas fotos. As imagens de banco que ocupavam esses lugares foram removidas. Em 05/11/2026
+o Lucas pediu para tirar também a foto do drywall verde (era da internet) e mandou seis fotos
+novas de obra: as townhouses, as duas varandas, o prédio de tijolo e a sala com lareira.
 
-São 28 fotos e um vídeo. Doze ficam à vista e o botão abre o resto. Esse número é a constante
+São 33 fotos e um vídeo. Doze ficam à vista e o botão abre o resto. Esse número é a constante
 `FOTOS_A_VISTA` em `js/main.js`, e o `nth-child(n+13)` do CSS precisa acompanhá-la.
 
 ### Publicar uma foto nova
@@ -132,6 +134,23 @@ Para um vídeo, troque `data-src` por `data-video` e acrescente o `.foto__play` 
 Fecha com Esc, com clique fora ou no X. As setas do teclado e o arrastar do dedo trocam
 de foto, e a navegação é circular e passa por tudo, mesmo com o quadro recolhido. Ao fechar, o
 foco volta para a foto que abriu. O vídeo toca sozinho, exceto para quem pede menos movimento.
+
+## Depoimentos
+
+São clientes reais que o Lucas mandou em 05/11/2026. Por pedido dele, aparece só o nome e a
+cidade: nada de telefone, e-mail ou endereço. A frase de cada um foi redigida a pedido dele.
+No lugar de foto vai um círculo com as iniciais, na cor de uma categoria (`data-tone`), porque
+um rosto de banco de imagem ao lado de um nome real seria enganoso.
+
+Para trocar ou acrescentar, copie um `<li class="depo__item">`, mude nome, cidade, iniciais e
+frase, e ponha a frase em `js/pt.js`. A lista usa três colunas, então o total fica melhor em
+múltiplos de três.
+
+## Drywall
+
+Até 05/11/2026 o site dizia que a empresa só fazia o acabamento. O Lucas passou a instalar
+também, então o serviço 05, o FAQ, o formulário e os textos de SEO falam em instalação e
+acabamento.
 
 ## Cartão de compartilhamento
 
@@ -235,6 +254,7 @@ para blob e o scroll do hero fica travado.
 
 ## Pendências
 
-- Fotos reais dos projetos.
+- Vídeo IMG_7031.MOV (228 MB) que o Lucas mandou em 05/11/2026: não baixou pelo WhatsApp do
+  computador, precisa ser reenviado.
 - Confirmar o email definitivo da empresa (hoje está `contact@prodesignpainting.com`).
 - Confirmar a área de atendimento exata para a resposta do FAQ e para o texto de SEO.

@@ -28,8 +28,8 @@ window.TRADUCAO_PT = {
     'Uxbridge, Massachusetts · Especialistas em residências',
   'A better finish for the place you call home.':
     'Um acabamento melhor para o lugar que você chama de lar.',
-  'Interior and exterior painting, deck washing, finish carpentry and drywall taping. Careful preparation, honest workmanship and a beautiful result from the first brushstroke to the final walkthrough.':
-    'Pintura interna e externa, lavagem de deck, carpintaria de acabamento e rejunte de drywall. Preparação cuidadosa, trabalho honesto e um resultado bonito, da primeira pincelada à vistoria final.',
+  'Interior and exterior painting, deck washing, finish carpentry and drywall installation. Careful preparation, honest workmanship and a beautiful result from the first brushstroke to the final walkthrough.':
+    'Pintura interna e externa, lavagem de deck, carpintaria de acabamento e instalação de drywall. Preparação cuidadosa, trabalho honesto e um resultado bonito, da primeira pincelada à vistoria final.',
   'Craft in motion': 'Ofício em movimento',
   'Scroll to reveal': 'Role para revelar',
 
@@ -65,6 +65,7 @@ window.TRADUCAO_PT = {
   'Exterior work': 'Trabalho externo',
   'Exterior painting, before': 'Pintura externa, antes',
   'Exterior painting, after': 'Pintura externa, depois',
+  'Exterior painting': 'Pintura externa',
   'Interior painting': 'Pintura interna',
   'Cabinet painting': 'Pintura de armários',
   'Deck': 'Deck',
@@ -111,11 +112,11 @@ window.TRADUCAO_PT = {
   'Finish Carpentry': 'Carpintaria de acabamento',
   'Elevate the details with precise trim, baseboards, moldings and finishing touches that give a room a more complete, refined character.':
     'Valorize os detalhes com molduras, rodapés e arremates precisos, que dão ao ambiente um caráter mais completo e refinado.',
-  'Drywall Taping & Finishing': 'Rejunte e acabamento de drywall',
-  'Professional taping, mudding, sanding and surface finishing for smooth, paint-ready walls and ceilings.':
-    'Rejunte, massa, lixamento e acabamento profissional para paredes e tetos lisos, prontos para pintar.',
-  'Finishing only. We do not hang or install drywall.':
-    'Somente acabamento. Não fazemos a montagem nem a instalação das placas.',
+  'Drywall Installation & Finishing': 'Instalação e acabamento de drywall',
+  'Hanging, taping, mudding, sanding and surface finishing for smooth, paint-ready walls and ceilings.':
+    'Instalação das placas, rejunte, massa, lixamento e acabamento para paredes e tetos lisos, prontos para pintar.',
+  'From new board to a paint-ready finish, with one crew.':
+    'Da placa nova ao acabamento pronto para pintar, com uma equipe só.',
   'Get an estimate': 'Pedir orçamento',
 
   /* ---------- Duvidas ---------- */
@@ -132,11 +133,11 @@ window.TRADUCAO_PT = {
     'Atendemos Uxbridge, Massachusetts, e as cidades vizinhas. Pergunte sobre a sua cidade quando ligar.',
   'Do you work on interior and exterior projects?': 'Vocês fazem projetos internos e externos?',
   'Yes.': 'Sim. A',
-  'provides professional interior and exterior painting for residential spaces, plus deck washing, finish carpentry and drywall taping.':
-    'faz pintura interna e externa profissional em residências, além de lavagem de deck, carpintaria de acabamento e rejunte de drywall.',
+  'provides professional interior and exterior painting for residential spaces, plus deck washing, finish carpentry and drywall installation and finishing.':
+    'faz pintura interna e externa profissional em residências, além de lavagem de deck, carpintaria de acabamento e instalação e acabamento de drywall.',
   'Do you install drywall?': 'Vocês instalam drywall?',
-  'No. We provide drywall taping and finishing only, including mudding, sanding and paint-ready preparation. We do not hang or install drywall.':
-    'Não. Fazemos apenas o rejunte e o acabamento, incluindo massa, lixamento e preparação para pintura. Não montamos nem instalamos as placas.',
+  'Yes. We hang new drywall and take care of the full finish: taping, mudding, sanding and paint-ready preparation. One crew from bare framing to the final coat.':
+    'Sim. Instalamos as placas de drywall e cuidamos de todo o acabamento: rejunte, massa, lixamento e preparação para pintura. Uma equipe só, da estrutura bruta à última demão.',
   'Can I use the 10% discount on any project?': 'Posso usar os 10% de desconto em qualquer projeto?',
   'The first-project discount is available to eligible new customers. Contact us for details and availability.':
     'O desconto de primeiro projeto vale para clientes novos que se enquadrem nas condições. Fale com a gente para saber os detalhes e a disponibilidade.',
@@ -145,16 +146,18 @@ window.TRADUCAO_PT = {
   'Testimonials': 'Depoimentos',
   'Ask the people': 'Pergunte a quem',
   'who live with our work': 'convive com o nosso trabalho',
-  'They covered every floor before opening a single can. Two rooms and the hallway in three days, and the trim lines are sharp enough that I keep pointing them out to people.':
-    'Cobriram todo o piso antes de abrir a primeira lata. Dois cômodos e o corredor em três dias, e as linhas das molduras ficaram tão retas que eu fico mostrando para as visitas.',
-  'Sample name': 'Nome de exemplo',
-  'Interior painting, Uxbridge': 'Pintura interna, Uxbridge',
-  'The estimate came the next morning and the price held to the end. No change orders, no surprises. The siding went through a hard winter and still looks like the day they finished.':
-    'O orçamento chegou na manhã seguinte e o preço se manteve até o fim. Sem aditivos, sem surpresas. O revestimento passou por um inverno duro e continua como no dia em que terminaram.',
-  'Exterior painting, Whitinsville': 'Pintura externa, Whitinsville',
-  'Drywall, trim and paint with one crew, so there was nobody to chase and nobody blaming the next guy. They cleaned up every evening, which mattered with kids in the house.':
-    'Drywall, molduras e pintura com uma equipe só, então não tive que correr atrás de ninguém nem ouvir um culpando o outro. Limpavam tudo no fim do dia, o que faz diferença com crianças em casa.',
-  'Full remodel, Northbridge': 'Reforma completa, Northbridge',
+  'Reliable from the first call to the last coat. They showed up when they said they would, kept the house clean and the finish looks great.':
+    'Confiáveis da primeira ligação à última demão. Chegaram quando disseram que chegariam, mantiveram a casa limpa e o acabamento ficou ótimo.',
+  'Really great work and a company you can trust. The crew was careful with our home and the result came out even better than we pictured.':
+    'Um trabalho excelente e uma empresa em quem dá para confiar. A equipe cuidou da nossa casa e o resultado ficou ainda melhor do que imaginávamos.',
+  'Fair price, clear communication and very clean work. I would hire them again without thinking twice.':
+    'Preço justo, conversa clara e um serviço muito limpo. Contrataria de novo sem pensar duas vezes.',
+  'Professional, friendly and on time. Every detail was taken care of and they left the place spotless at the end of each day.':
+    'Profissionais, atenciosos e pontuais. Cuidaram de cada detalhe e deixaram tudo impecável no fim de cada dia.',
+  'They took the job from start to finish without any stress for us. Beautiful work and a team that really cares.':
+    'Tocaram a obra do começo ao fim sem nenhuma dor de cabeça para nós. Trabalho bonito e uma equipe que realmente se importa.',
+  'A solid, dependable crew. The quality speaks for itself and they stood behind every part of the job.':
+    'Uma equipe firme e confiável. A qualidade fala por si e eles responderam por cada parte do serviço.',
 
   /* ---------- Contato ---------- */
   'Start your project': 'Comece o seu projeto',
@@ -186,7 +189,7 @@ window.TRADUCAO_PT = {
   'Navigate': 'Navegar',
   /* O rodape escreve dois servicos com outra caixa alta */
   'Deck Washing': 'Lavagem de deck',
-  'Drywall Taping': 'Rejunte de drywall',
+  'Drywall': 'Drywall',
   'Contact': 'Contato',
   'Painting and Remodeling. All rights reserved.': 'Pintura e Reformas. Todos os direitos reservados.',
   'Made by': 'Feito por',
@@ -205,6 +208,6 @@ window.TRADUCAO_PT = {
   'Next photo': 'Próxima foto',
   'Five out of five stars': 'Cinco de cinco estrelas',
   'PRODESIGN Painting & Remodeling | Uxbridge, MA': 'PRODESIGN Pintura e Reformas | Uxbridge, MA',
-  'Interior and exterior painting, deck washing, finish carpentry and drywall taping in Uxbridge, Massachusetts. Free estimates and 10% off your first project.':
-    'Pintura interna e externa, lavagem de deck, carpintaria de acabamento e rejunte de drywall em Uxbridge, Massachusetts. Orçamento grátis e 10% de desconto no primeiro projeto.'
+  'Interior and exterior painting, deck washing, finish carpentry and drywall installation in Uxbridge, Massachusetts. Free estimates and 10% off your first project.':
+    'Pintura interna e externa, lavagem de deck, carpintaria de acabamento e instalação de drywall em Uxbridge, Massachusetts. Orçamento grátis e 10% de desconto no primeiro projeto.'
 };

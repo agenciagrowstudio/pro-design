@@ -1606,12 +1606,22 @@ body.is-locked .header .logo__img--claro { opacity: 1; }
   color: var(--tinta-media);
 }
 .depo__autor { display: flex; align-items: center; gap: 12px; margin-top: 2px; }
+/* Clientes reais: no lugar de foto, as iniciais sobre o tom suave
+   da categoria (data-tone). Rosto de banco ao lado de nome real
+   seria enganoso. */
 .depo__foto {
+  display: grid;
+  place-items: center;
   width: 44px;
   height: 44px;
   flex: none;
   border-radius: 50%;
-  object-fit: cover;
+  background: var(--tom-suave, var(--superficie-2));
+  color: var(--tom, var(--tinta));
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
 }
 .depo__dados { display: flex; flex-direction: column; gap: 2px; }
 .depo__nome { font-weight: 700; font-size: 14.5px; color: var(--tinta); }
