@@ -66,6 +66,7 @@ window.TRADUCAO_PT = {
   'Exterior painting, before': 'Pintura externa, antes',
   'Exterior painting, after': 'Pintura externa, depois',
   'Exterior painting': 'Pintura externa',
+  'New construction': 'Obra nova',
   'Interior painting': 'Pintura interna',
   'Cabinet painting': 'Pintura de armários',
   'Deck': 'Deck',

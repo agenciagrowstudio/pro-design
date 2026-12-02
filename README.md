@@ -101,8 +101,10 @@ Todas as imagens foram enviadas pelo cliente pelo WhatsApp. O mural dos depoimen
 mesmas fotos. As imagens de banco que ocupavam esses lugares foram removidas. Em 05/11/2026
 o Lucas pediu para tirar também a foto do drywall verde (era da internet) e mandou seis fotos
 novas de obra: as townhouses, as duas varandas, o prédio de tijolo e a sala com lareira.
+O vídeo da visita pela townhouse pronta (IMG_7031) entrou em 02/12/2026, convertido para
+576x1024, sem áudio, como o vídeo dos armários.
 
-São 33 fotos e um vídeo. Doze ficam à vista e o botão abre o resto. Esse número é a constante
+São 33 fotos e dois vídeos. Doze ficam à vista e o botão abre o resto. Esse número é a constante
 `FOTOS_A_VISTA` em `js/main.js`, e o `nth-child(n+13)` do CSS precisa acompanhá-la.
 
 ### Publicar uma foto nova
@@ -254,7 +256,5 @@ para blob e o scroll do hero fica travado.
 
 ## Pendências
 
-- Vídeo IMG_7031.MOV (228 MB) que o Lucas mandou em 05/11/2026: não baixou pelo WhatsApp do
-  computador, precisa ser reenviado.
 - Confirmar o email definitivo da empresa (hoje está `contact@prodesignpainting.com`).
 - Confirmar a área de atendimento exata para a resposta do FAQ e para o texto de SEO.
