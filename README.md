@@ -256,5 +256,4 @@ para blob e o scroll do hero fica travado.
 
 ## Pendências
 
-- Confirmar o email definitivo da empresa (hoje está `contact@prodesignpainting.com`).
 - Confirmar a área de atendimento exata para a resposta do FAQ e para o texto de SEO.

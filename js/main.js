@@ -915,7 +915,7 @@
      e abre o cliente de email. Com data-endpoint preenchido,
      envia por POST.
      ======================================================= */
-  var EMAIL_DESTINO = 'contact@prodesignpainting.com';
+  var EMAIL_DESTINO = 'team@prodesignboston.com';
 
   function marcarErro(campo, erro) {
     var caixa = campo.closest('.field');
