@@ -158,7 +158,9 @@ acabamento.
 
 Quando alguém cola o link do site no WhatsApp, no Facebook ou no LinkedIn, o robô desses
 aplicativos lê as tags Open Graph do `<head>` e monta a miniatura. A imagem é
-`assets/img/og-image.jpg`, um recorte 1200x630 da cena do hero, com 173 KB.
+`assets/img/og-image-van.jpg`, a van da empresa com a marca na lateral, em
+1200x630 e 176 KB (trocada em 04/12/2026; o nome do arquivo mudou para o WhatsApp buscar
+a imagem nova em vez de reaproveitar a antiga).
 
 Três regras que esse cartão não perdoa:
 
